@@ -32,9 +32,10 @@
 <p align="center">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5d4d4284-b34b-4838-bf60-b87c80486754" />
 <p align="center">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/abb59020-afae-4c77-9513-c16a343c8ef2" />
  ${\textsf{\color{#e5d7bd}by me!}}$
 </p>
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/70d1a55a-8626-4948-98bb-2021d5b47eea" />
 </p>
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/abb59020-afae-4c77-9513-c16a343c8ef2" />
 </details>
