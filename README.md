@@ -25,12 +25,16 @@
 
 
 <details>
-<summary> &nbsp;&nbsp;aww so cute </summary><br>
+<summary> &nbsp;&nbsp;clawedoctor art </summary><br>
 <p align="center">
- ${\textsf{\color{#ecd0cb}by haru}}$
+ ${\textsf{\color{#ecd0cb}by haru <3}}$
 </p>
 <p align="center">
-<img width="210" alt="image" src="https://github.com/user-attachments/assets/be4833a7-f5db-4d61-8874-092eaeda1d1f" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/5d4d4284-b34b-4838-bf60-b87c80486754" />
+<p align="center">
+ ${\textsf{\color{#ecd0cb}by me!}}$
+</p>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/70d1a55a-8626-4948-98bb-2021d5b47eea" />
 </p>
 
 </details>
