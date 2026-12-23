@@ -37,5 +37,4 @@
 </p>
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/70d1a55a-8626-4948-98bb-2021d5b47eea" />
 </p>
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/abb59020-afae-4c77-9513-c16a343c8ef2" />
 </details>
